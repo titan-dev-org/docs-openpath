@@ -1,0 +1,25 @@
+---
+title: Kode Error
+description: Daftar kode error dan cara penanganannya
+---
+
+# Kode Error & Penanganan
+
+| Status | Arti | Solusi |
+|---|---|---|
+| **200** | Berhasil | — |
+| **400** | Permintaan tidak valid | Periksa format JSON dan nama model |
+| **401** | API Key tidak valid | Pastikan key benar dan aktif |
+| **404** | Model tidak ditemukan | Periksa nama model di daftar |
+| **429** | Batas laju terlampaui | Tunggu lalu coba lagi, atau kurangi frekuensi |
+| **500** | Kesalahan internal | Coba lagi beberapa saat |
+| **503** | Layanan tidak tersedia | Upstream sedang gangguan |
+
+## Batasan Laju
+
+Untuk menjaga kualitas layanan bagi semua pengguna, terdapat pembatasan laju per akun. Jika melewati batas, API akan mengembalikan status `429`.
+
+> **Catatan:** Semua API Key dalam satu akun berbagi penghitung yang sama. Membuat Key baru tidak menambah kuota.
+```
+
+---
