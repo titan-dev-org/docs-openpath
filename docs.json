@@ -15,7 +15,6 @@
       "group": "Referensi API",
       "pages": [
         { "title": "Endpoint", "href": "/endpoint" },
-        { "title": "Model", "href": "/models" },
         { "title": "Kode Error", "href": "/errors" }
       ]
     },
