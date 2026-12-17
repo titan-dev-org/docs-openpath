@@ -1,0 +1,85 @@
+---
+title: Panduan Memulai
+description: Cara menggunakan API Gateway AI OpenPath
+---
+
+# Panduan Memulai
+
+OpenPath adalah gateway API AI gratis — satu API Key untuk semua model, kompatibel penuh dengan OpenAI.
+
+## Base URL
+
+```
+
+https://openpath.web.id/v1
+
+```
+
+## Langkah Pertama
+
+1. Daftar akun di [halaman utama](https://openpath.web.id)
+2. Masuk ke dasbor, buka menu **Token**, buat API Key baru
+3. Salin key yang diawali `sk-`
+4. Gunakan key tersebut untuk memanggil endpoint
+
+## Contoh Pertama (curl)
+
+```bash
+curl https://openpath.web.id/v1/chat/completions \
+  -H "Authorization: Bearer sk-xxxxxxxx" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {"role": "user", "content": "Halo!"}
+    ]
+  }'
+```
+
+Contoh Python
+
+```python
+from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://openpath.web.id/v1",
+    api_key="sk-xxxxxxxx"
+)
+
+resp = client.chat.completions.create(
+    model="openai/gpt-oss-20b",
+    messages=[{"role": "user", "content": "Halo!"}]
+)
+print(resp.choices[0].message.content)
+```
+
+Contoh Node.js
+
+```javascript
+import OpenAI from "openai";
+
+const client = new OpenAI({
+  baseURL: "https://openpath.web.id/v1",
+  apiKey: "sk-xxxxxxxx",
+});
+
+const resp = await client.chat.completions.create({
+  model: "openai/gpt-oss-20b",
+  messages: [{ role: "user", content: "Halo!" }],
+});
+console.log(resp.choices[0].message.content);
+```
+
+Autentikasi
+
+Semua permintaan harus menyertakan header:
+
+```
+Authorization: Bearer sk-xxxxxxxx
+```
+
+API Key dapat dibuat dan dikelola melalui menu Token di dasbor.
+
+```
+
+---
