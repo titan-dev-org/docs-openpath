@@ -1,0 +1,49 @@
+---
+title: Endpoint
+description: Daftar endpoint API OpenPath
+---
+
+# Endpoint
+
+| Method | Path | Deskripsi |
+|---|---|---|
+| **POST** | `/v1/chat/completions` | Chat completion (kompatibel OpenAI) |
+| **GET** | `/v1/models` | Daftar model yang tersedia |
+| **POST** | `/v1/embeddings` | Embeddings (jika didukung upstream) |
+
+## Chat Completions
+
+```
+
+POST /v1/chat/completions
+
+```
+
+Parameter utama:
+
+| Parameter | Tipe | Wajib | Deskripsi |
+|---|---|---|---|
+| `model` | string | Ya | Nama model, misalnya `openai/gpt-oss-20b` |
+| `messages` | array | Ya | Daftar pesan percakapan |
+| `stream` | boolean | Tidak | Aktifkan streaming (`true`/`false`) |
+| `temperature` | number | Tidak | Kreativitas respons (0–2) |
+| `max_tokens` | integer | Tidak | Batas token output |
+
+## Daftar Model
+
+```
+
+GET /v1/models
+
+```
+
+Mengembalikan daftar model yang tersedia untuk API Key Anda.
+
+```bash
+curl https://openpath.web.id/v1/models \
+  -H "Authorization: Bearer sk-xxxxxxxx"
+```
+
+```
+
+---
