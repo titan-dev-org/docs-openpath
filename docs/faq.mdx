@@ -1,0 +1,33 @@
+---
+title: FAQ
+description: Pertanyaan yang sering diajukan
+---
+
+# FAQ
+
+## Apakah layanan ini gratis?
+
+Ya, Layanan disediakan gratis. Tidak ada biaya dan tidak perlu kartu kredit. Layanan dapat berubah atau dihentikan sewaktu-waktu.
+
+## Apakah percakapan saya disimpan?
+
+Tidak. Kami tidak menyimpan konten percakapan Anda. Permintaan diteruskan ke penyedia upstream untuk diproses, lalu hasilnya dikembalikan kepada Anda.
+
+## Kenapa saya mendapat 429?
+
+Anda melewati batas laju yang ditetapkan. Kurangi frekuensi permintaan atau tunggu beberapa saat sebelum mencoba lagi.
+
+## Kenapa model tertentu mengembalikan 404?
+
+Nama model salah, atau model tersebut belum dikonfigurasi di channel. Cek daftar model di halaman [Model](/models) atau panggil `/v1/models`.
+
+## Bisakah saya menggunakan SDK OpenAI?
+
+Bisa. Cukup ganti `base_url` ke `https://openpath.web.id/v1` dan isi `api_key` dengan key dari dasbor.
+
+## Apakah ada dukungan streaming?
+
+Ya, endpoint `/v1/chat/completions` mendukung streaming dengan parameter `"stream": true`.
+```
+
+---
