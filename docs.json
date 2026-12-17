@@ -1,0 +1,29 @@
+{
+  "name": "OpenPath Docs",
+  "description": "Dokumentasi API Gateway AI OpenPath — satu API Key untuk semua model.",
+  "theme": {
+    "primary": "#111111"
+  },
+  "sidebar": [
+    {
+      "group": "Memulai",
+      "pages": [
+        { "title": "Panduan Memulai", "href": "/" }
+      ]
+    },
+    {
+      "group": "Referensi API",
+      "pages": [
+        { "title": "Endpoint", "href": "/endpoint" },
+        { "title": "Model", "href": "/models" },
+        { "title": "Kode Error", "href": "/errors" }
+      ]
+    },
+    {
+      "group": "Lainnya",
+      "pages": [
+        { "title": "FAQ", "href": "/faq" }
+      ]
+    }
+  ]
+}
